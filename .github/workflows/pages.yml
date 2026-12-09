@@ -24,7 +24,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: false
       - name: Unpack source bundle
         run: mkdir crm && unzip -q yuls-one-crm-demo-source.zip -d crm
       - name: Install dependencies
