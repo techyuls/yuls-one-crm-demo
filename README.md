@@ -12,7 +12,7 @@ La contraseña es pública y solo abre esta simulación académica en el navegad
 
 ## Código fuente
 
-El código, pruebas, prompts, documentación y datos de ejemplo están en [`yuls-one-crm-demo-source-v2.zip`](yuls-one-crm-demo-source-v2.zip). Descarga y extrae el ZIP para ejecutar el proyecto; el README completo está incluido.
+El código, pruebas, prompts, ficha PDF, documentación y datos de ejemplo están en [`yuls-one-crm-demo-source-v5.zip`](yuls-one-crm-demo-source-v5.zip). Descarga y extrae el ZIP para ejecutar el proyecto; el README completo está incluido.
 
 GitHub Pages compila la app estática a partir de ese paquete mediante Actions. Vercel no se utiliza.
 
