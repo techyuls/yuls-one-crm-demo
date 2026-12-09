@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 22
       - name: Unpack source bundle
-        run: mkdir crm && unzip -q yuls-one-crm-demo-source-v4.zip -d crm
+        run: mkdir crm && unzip -q yuls-one-crm-demo-source-v5.zip -d crm
       - name: Install dependencies
         working-directory: crm
         run: npm ci
