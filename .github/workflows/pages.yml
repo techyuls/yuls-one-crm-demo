@@ -1,10 +1,14 @@
 name: Deploy YULS ONE CRM Demo to GitHub Pages
 
 
+
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
+
 
 
 permissions:
@@ -13,9 +17,13 @@ permissions:
   id-token: write
 
 
+
+
 concurrency:
   group: github-pages
   cancel-in-progress: true
+
+
 
 
 jobs:
@@ -29,12 +37,8 @@ jobs:
         with:
           node-version: 22
       - name: Unpack source bundle
-        run: mkdir crm && unzip -q yuls-one-crm-demo-source-v2.zip -d crm
+        run: mkdir crm && unzip -q yuls-one-crm-demo-source-v3.zip -d crm
       - name: Install dependencies
         working-directory: crm
         run: npm ci
       - name: Build static site
-        working-directory: crm
-        run: npm run build
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
